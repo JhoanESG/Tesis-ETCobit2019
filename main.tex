@@ -1,0 +1,39 @@
+\documentclass[12pt,oneside]{report} % Puedes usar book/article según formato de tu universidad
+
+% =====================
+%   Preambulo
+% =====================
+\input{Preambulo/preambulo} % Cargar configuración, paquetes y comandos personalizados
+
+\begin{document}
+	
+	% =====================
+	%   Portada y preliminares
+	% =====================
+	%\include{estilos/portada}       % Portada (si tienes un archivo separado)
+	\tableofcontents                % Índice
+	\listoffigures                   % Lista de figuras (opcional)
+	\listoftables                    % Lista de tablas (opcional)
+	
+	% =====================
+	%   Capítulos principales
+	% =====================
+	\include{Capitulos/introduccion}
+	\include{Capitulos/marco_teorico}
+	\include{Capitulos/metodologia}
+	\include{Capitulos/resultados}
+	\include{Capitulos/conclusiones}
+	
+	% =====================
+	%   Bibliografía
+	% =====================
+	%\bibliographystyle{apalike}  % Estilo de citas (APA, IEEE, etc.)
+	%\bibliography{referencias}
+	
+	% =====================
+	%   Anexos
+	% =====================
+	\appendix
+	% \include{anexos/cuestionario}
+	
+\end{document}
